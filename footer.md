@@ -1,0 +1,1 @@
+Kouyatra ERP · Front web `kyerp-web` · Socaf Technologies · Wiki mis à jour à chaque tâche terminée
